@@ -1,6 +1,6 @@
 **Welcome to the MiniSub wiki!**
 
-![MiniSub Screenshot](http://img683.imageshack.us/img683/3193/scrn03u.png)
+![MiniSub Screenshot](http://img220.imageshack.us/img220/3959/scrn04.png)
 
 **Guides**
 
