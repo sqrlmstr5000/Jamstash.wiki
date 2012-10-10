@@ -1,7 +1,5 @@
 **Welcome to the MiniSub Wiki!**
 
-**Guides**
-
 [Getting Started](https://github.com/tsquillario/MiniSub/wiki/Getting-Started)
 
 [Known Issues](https://github.com/tsquillario/MiniSub/wiki/Known-Issues)
