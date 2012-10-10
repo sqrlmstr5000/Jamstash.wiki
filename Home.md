@@ -1,6 +1,4 @@
-**Welcome to the MiniSub wiki!**
-
-![MiniSub Screenshot](http://img220.imageshack.us/img220/3959/scrn04.png)
+**Welcome to the MiniSub Wiki!**
 
 **Guides**
 
@@ -10,4 +8,4 @@
 
 [To Do](https://github.com/tsquillario/MiniSub/wiki/To-Do)
 
-[MiniSub Forum Thread](http://forum.subsonic.org/forum/viewtopic.php?f=8&t=7553)
+[MiniSub Forum](http://forum.subsonic.org/forum/viewforum.php?f=12)
