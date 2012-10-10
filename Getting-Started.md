@@ -1,4 +1,4 @@
-**How To Install MiniSub**
+# How To Install MiniSub
 
 1. Create a folder under the Subsonic install directory (eg. MiniSub) 
    - Windows: C:\subsonic\jetty\<num>\webapp
@@ -6,3 +6,14 @@
    - Linux: /var/subsonic/jetty/<num>/webapp
 2. Copy the contents of the MiniSub zip file into the created directory 
 3. Go to http://hostname:port/MiniSub, if you're not already logged in you will be redirected to the Subsonic login page. Login, be sure to click "Remember Me" to stay logged in. After you login go to the the URL again.
+
+# Troubleshooting
+
+_I don't know what to enter for the Server?_
+It's typically the same URL you use to access the normal Subsonic web interface: Subsonic Server URL Ex: http://host:port/subsonic
+
+_When I launch the Chrome App none of my artists are showing up?_
+First, make sure your Username, Password & Server are correct. Secondly, if you configured your server to use HTTPS and it's using a self-signed certificate you will either have to install it into your browser or use the Manual Install procedures above so you can accept the Certificate warning.
+
+_How do I sign up for the MiniSub (Beta) Chrome App?_
+[http://forum.subsonic.org/forum/viewtopic.php?f=12&t=10434](http://forum.subsonic.org/forum/viewtopic.php?f=12&t=10434)
