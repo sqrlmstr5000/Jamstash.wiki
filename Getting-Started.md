@@ -1,5 +1,10 @@
-# How To Install MiniSub
+# How To Install MiniSub 
 
+**Easy Install**
+Install the MiniSub Chrome App from the Chrome Web Store.
+[https://chrome.google.com/webstore/detail/minisub/jccdpflnecheidefpofmlblgebobbloc](https://chrome.google.com/webstore/detail/minisub/jccdpflnecheidefpofmlblgebobbloc)
+
+**Manual Install**
 1. Create a folder under the Subsonic install directory (eg. MiniSub) 
    - Windows: C:\subsonic\jetty\<num>\webapp
    - Mac OSX: /Library/Application Support/Subsonic/jetty/<num>/webapp
