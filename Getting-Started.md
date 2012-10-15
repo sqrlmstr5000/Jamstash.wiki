@@ -8,7 +8,9 @@ Install the MiniSub Chrome App from the Chrome Web Store.
 **Permissions**
 
 You will have to allow MiniSub to "Access your data on all websites". I NEVER access, read, modify, store, or transmit your personal data. This is required because your Subsonic server could be at any URL _http://_ or _https://_
+
 [https://github.com/tsquillario/MiniSub/blob/master/manifest.json](https://github.com/tsquillario/MiniSub/blob/master/manifest.json)
+
 [http://developer.chrome.com/extensions/xhr.html](http://developer.chrome.com/extensions/xhr.html)
 
 **Manual Install**
