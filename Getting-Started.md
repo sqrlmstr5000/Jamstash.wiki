@@ -5,6 +5,14 @@
 Install the MiniSub Chrome App from the Chrome Web Store.
 [https://chrome.google.com/webstore/detail/minisub/jccdpflnecheidefpofmlblgebobbloc](https://chrome.google.com/webstore/detail/minisub/jccdpflnecheidefpofmlblgebobbloc)
 
+**Permissions**
+"unlimited_storage" - HTML5 localStorage
+"notifications" - HTML5 Notifications
+"http://*/*" - Required to access Subsonic server over HTTP
+"https://*/*" - Required to access Subsonic server over HTTPS
+[https://github.com/tsquillario/MiniSub/blob/master/manifest.json](https://github.com/tsquillario/MiniSub/blob/master/manifest.json)
+[http://developer.chrome.com/extensions/xhr.html](http://developer.chrome.com/extensions/xhr.html)
+
 **Manual Install**
 
 1. Create a folder under the Subsonic install directory (eg. MiniSub) 
