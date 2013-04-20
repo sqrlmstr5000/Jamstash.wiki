@@ -1,5 +1,9 @@
 # How To Install
 
+**Even Easier Install**
+
+Beta: http://tsquillario.github.io/Jamstash
+
 **Easy Install**
 
 Install the Chrome App from the Chrome Web Store.
