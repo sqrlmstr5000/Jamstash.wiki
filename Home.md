@@ -1,7 +1,7 @@
-**Welcome to the MiniSub Wiki!**
+**Welcome to the Wiki!**
 
-[Getting Started](https://github.com/tsquillario/MiniSub/wiki/Getting-Started)
+[Getting Started](https://github.com/tsquillario/Jamstash/wiki/Getting-Started)
 
-[Known Issues](https://github.com/tsquillario/MiniSub/wiki/Known-Issues)
+[Known Issues](https://github.com/tsquillario/Jamstash/wiki/Known-Issues)
 
-[MiniSub Forum](http://forum.subsonic.org/forum/viewforum.php?f=12)
+[Forum](http://forum.subsonic.org/forum/viewforum.php?f=12)
