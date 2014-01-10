@@ -2,7 +2,8 @@
 
 **Even Easier Install**
 
-Beta: http://tsquillario.github.io/Jamstash
+http://jamstash.com
+Beta: http://jamstash.com/beta
 
 **Easy Install**
 
