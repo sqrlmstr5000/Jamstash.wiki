@@ -3,6 +3,7 @@
 **Even Easier Install**
 
 http://jamstash.com
+
 Beta: http://jamstash.com/beta
 
 **Easy Install**
