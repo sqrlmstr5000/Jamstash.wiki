@@ -35,6 +35,4 @@ It's typically the same URL you use to access the normal Subsonic web interface:
 _When I launch the Chrome App none of my artists are showing up?_
 First, make sure your Username, Password & Server are correct. Secondly, if you configured your server to use HTTPS and it's using a self-signed certificate you will either have to install it into your browser or use the Manual Install procedures above so you can accept the Certificate warning.
 
-_How do I get a look at the beta/demo site?_ http://tsquillario.github.io/Jamstash
-
-_How do I sign up for the Beta Chrome App?_ http://forum.subsonic.org/forum/viewtopic.php?f=12&t=10434
+_How do I get a look at the beta/demo site?_ http://beta.jamstash.com
