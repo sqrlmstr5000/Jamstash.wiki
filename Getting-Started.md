@@ -4,7 +4,7 @@
 
 http://jamstash.com
 
-Beta: http://jamstash.com/beta
+Beta: http://beta.jamstash.com
 
 **Easy Install**
 
