@@ -20,12 +20,13 @@ Install the Chrome App from the Chrome Web Store.
 **Manual Install**
 
 1. Create a folder under the Subsonic install directory (eg. Jamstash) 
-   - Windows: C:\subsonic\jetty\[numbers]\webapp
-   - Mac OSX: /Library/Application Support/Subsonic/jetty/<num>/webapp
-   - Linux: /var/subsonic/jetty/[numbers]/webapp
+   - Windows: `C:\subsonic\jetty\[numbers]\webapp/`
+   - Mac OSX: `/Library/Application Support/Subsonic/jetty/[numbers]/webapp/`
+   - Linux: `/var/subsonic/jetty/[numbers]/webapp/`
 2. Download the latest Source from [https://github.com/tsquillario/Jamstash](https://github.com/tsquillario/Jamstash)
-3. Copy the contents of the zip file into the created directory 
-4. Go to http://hostname:port/Jamstash, if you're not already logged in you will be redirected to the Subsonic login page. Login, be sure to click "Remember Me" to stay logged in. After you login go to the the URL again.
+3. Extract the zip file in a temporary folder (e.g. `/tmp/Jamstash`)
+4. There should be a `dist/` folder in the extracted files, copy its contents into the previously created directory. (e.g. copy all files from `/tmp/Jamstash/dist/` to `subsonic/jetty/[numbers]/webapp/Jamstash/`)
+5. Go to `http://hostname:port/Jamstash`, if you're not already logged in you will be redirected to the Subsonic login page. Login, be sure to click "Remember Me" to stay logged in. After you login go to the the URL again.
 
 # Troubleshooting
 
